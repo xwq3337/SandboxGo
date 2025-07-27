@@ -1,0 +1,22 @@
+{"level":"DEBUG","ts":"2025-07-27T09:16:32.261Z","caller":"app/main.go:21","msg":"2000m"}
+{"level":"ERROR","ts":"2025-07-27T09:16:32.261Z","caller":"app/main.go:22","msg":"error message"}
+{"level":"DEBUG","ts":"2025-07-27T09:46:37.443Z","caller":"app/main.go:22","msg":"2000m"}
+{"level":"INFO","ts":"2025-07-27T09:46:37.443Z","caller":"app/main.go:24","msg":"{}"}
+{"level":"DEBUG","ts":"2025-07-27T09:46:59.073Z","caller":"app/main.go:22","msg":"2000m"}
+{"level":"INFO","ts":"2025-07-27T09:46:59.073Z","caller":"app/main.go:24","msg":"{}"}
+{"level":"INFO","ts":"2025-07-27T09:46:59.073Z","caller":"app/main.go:25","msg":"&{1234567890 python3 a,b=map(int,input().split())\nprint(a+b) [{1 1 2 3} {2 4 5 9} {3 10 20 30}] 1 128  python}"}
+{"level":"DEBUG","ts":"2025-07-27T09:47:47.643Z","caller":"app/main.go:22","msg":"2000m"}
+{"level":"INFO","ts":"2025-07-27T09:47:47.643Z","caller":"app/main.go:24","msg":"{}"}
+{"level":"INFO","ts":"2025-07-27T09:47:47.643Z","caller":"app/main.go:25","msg":"&{1234567890 python3 a,b=map(int,input().split())\nprint(a+b) [{1 1 2 3} {2 4 5 9} {3 10 20 30}] 1 128  python}"}
+{"level":"DEBUG","ts":"2025-07-27T09:48:08.926Z","caller":"app/main.go:22","msg":"2000m"}
+{"level":"INFO","ts":"2025-07-27T09:48:08.927Z","caller":"app/main.go:24","msg":"{}"}
+{"level":"INFO","ts":"2025-07-27T09:48:08.927Z","caller":"app/main.go:25","msg":"&{1234567890 python3 a,b=map(int,input().split())\nprint(a+b) [{1 1 2 3} {2 4 5 9} {3 10 20 30}] 1 128  python}"}
+{"level":"DEBUG","ts":"2025-07-27T09:50:06.570Z","caller":"app/main.go:22","msg":"2000m"}
+{"level":"INFO","ts":"2025-07-27T09:50:06.570Z","caller":"app/main.go:24","msg":"{}"}
+{"level":"INFO","ts":"2025-07-27T09:50:06.570Z","caller":"app/main.go:25","msg":"&{1234567890 python3 a,b=map(int,input().split())\nprint(a+b) [{1 1 2 3} {2 4 5 9} {3 10 20 30}] 1 128  python}"}
+{"level":"DEBUG","ts":"2025-07-27T09:53:04.461Z","caller":"app/main.go:22","msg":"2000m"}
+{"level":"INFO","ts":"2025-07-27T09:53:04.461Z","caller":"app/main.go:24","msg":"{\"submission_id\":\"1234567890\",\"language\":\"cpp\",\"code\":\"#include \\u003ciostream\\u003e\\nint main(){int a,b,c;std::cin\\u003e\\u003ea\\u003e\\u003eb\\u003e\\u003ec;std::cout\\u003c\\u003ca+b+c\\u003c\\u003cstd::endl;return 0;}\",\"testcases\":[{\"case_id\":1,\"stdin\":\"1 2 3\",\"expected\":\"6\"},{\"case_id\":2,\"stdin\":\"4 5 6\",\"expected\":\"15\"}],\"time_limit\":1,\"memory_limit\":64,\"message\":\"\",\"seccomp_profile\":\"cpp\"}"}
+{"level":"INFO","ts":"2025-07-27T09:53:04.461Z","caller":"app/main.go:25","msg":"{\"submission_id\":\"1234567890\",\"language\":\"python3\",\"code\":\"a,b=map(int,input().split())\\nprint(a+b)\",\"testcases\":[{\"case_id\":1,\"stdin\":\"1 2\",\"expected\":\"3\"},{\"case_id\":2,\"stdin\":\"4 5\",\"expected\":\"9\"},{\"case_id\":3,\"stdin\":\"10 20\",\"expected\":\"30\"}],\"time_limit\":1,\"memory_limit\":128,\"message\":\"\",\"seccomp_profile\":\"python\"}"}
+{"level":"DEBUG","ts":"2025-07-27T09:53:24.676Z","caller":"app/main.go:22","msg":"2000m"}
+{"level":"INFO","ts":"2025-07-27T09:53:24.677Z","caller":"app/main.go:24","msg":"{\n  \"submission_id\": \"1234567890\",\n  \"language\": \"cpp\",\n  \"code\": \"#include \\u003ciostream\\u003e\\nint main(){int a,b,c;std::cin\\u003e\\u003ea\\u003e\\u003eb\\u003e\\u003ec;std::cout\\u003c\\u003ca+b+c\\u003c\\u003cstd::endl;return 0;}\",\n  \"testcases\": [\n    {\n      \"case_id\": 1,\n      \"stdin\": \"1 2 3\",\n      \"expected\": \"6\"\n    },\n    {\n      \"case_id\": 2,\n      \"stdin\": \"4 5 6\",\n      \"expected\": \"15\"\n    }\n  ],\n  \"time_limit\": 1,\n  \"memory_limit\": 64,\n  \"message\": \"\",\n  \"seccomp_profile\": \"cpp\"\n}"}
+{"level":"INFO","ts":"2025-07-27T09:53:24.677Z","caller":"app/main.go:25","msg":"{\n  \"submission_id\": \"1234567890\",\n  \"language\": \"python3\",\n  \"code\": \"a,b=map(int,input().split())\\nprint(a+b)\",\n  \"testcases\": [\n    {\n      \"case_id\": 1,\n      \"stdin\": \"1 2\",\n      \"expected\": \"3\"\n    },\n    {\n      \"case_id\": 2,\n      \"stdin\": \"4 5\",\n      \"expected\": \"9\"\n    },\n    {\n      \"case_id\": 3,\n      \"stdin\": \"10 20\",\n      \"expected\": \"30\"\n    }\n  ],\n  \"time_limit\": 1,\n  \"memory_limit\": 128,\n  \"message\": \"\",\n  \"seccomp_profile\": \"python\"\n}"}
