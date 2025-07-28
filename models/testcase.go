@@ -1,32 +1,5 @@
 package models
 
-import "sandbox/utils/jsonx"
-
-type InputStruct struct {
-	SubmissionID    string          `json:"submission_id"`
-	Language        string          `json:"language"`
-	Code            string          `json:"code"`
-	TestCases       []TestCase      `json:"testcases"`
-	ResourcesLimits ResourcesLimits `json:"resources_limits"`
-	Message         string          `json:"message"`
-	SeccompProfile  string          `json:"seccomp_profile"`
-}
-
-type TestCase struct {
-	CaseID   int    `json:"case_id"`
-	Stdin    string `json:"stdin"`
-	Expected string `json:"expected"`
-}
-
-func (i InputStruct) String() string {
-	jsonBytes, _ := jsonx.MarshalIndent(
-		i,
-		"",
-		"  ",
-	)
-	return string(jsonBytes)
-}
-
 func GetCppTest() *InputStruct {
 	return &InputStruct{
 		SubmissionID: "1234567890",
@@ -39,6 +12,8 @@ func GetCppTest() *InputStruct {
 		ResourcesLimits: ResourcesLimits{
 			CpuTime:     1,
 			MemoryBytes: 64 * 1024 * 1024,
+			StackBytes:  1024 * 1024,
+			OutputBytes: 1024 * 1024,
 		},
 		Message:        "",
 		SeccompProfile: "cpp",
@@ -57,6 +32,8 @@ func GetPythonTest() *InputStruct {
 		ResourcesLimits: ResourcesLimits{
 			CpuTime:     1,
 			MemoryBytes: 128 * 1024 * 1024,
+			StackBytes:  1024 * 1024,
+			OutputBytes: 1024 * 1024,
 		},
 		Message:        "",
 		SeccompProfile: "python",
@@ -74,6 +51,8 @@ func GetGoTest() *InputStruct {
 		ResourcesLimits: ResourcesLimits{
 			CpuTime:     1,
 			MemoryBytes: 128 * 1024 * 1024,
+			StackBytes:  1024 * 1024,
+			OutputBytes: 1024 * 1024,
 		},
 		Message:        "",
 		SeccompProfile: "go",
@@ -90,6 +69,8 @@ func GetJavaTest() *InputStruct {
 		ResourcesLimits: ResourcesLimits{
 			CpuTime:     1,
 			MemoryBytes: 128 * 1024 * 1024,
+			StackBytes:  1024 * 1024,
+			OutputBytes: 1024 * 1024,
 		},
 		Message:        "",
 		SeccompProfile: "java",
@@ -106,6 +87,8 @@ func GetRustTest() *InputStruct {
 		ResourcesLimits: ResourcesLimits{
 			CpuTime:     1,
 			MemoryBytes: 128 * 1024 * 1024,
+			StackBytes:  1024 * 1024,
+			OutputBytes: 1024 * 1024,
 		},
 		Message:        "",
 		SeccompProfile: "rust",

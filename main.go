@@ -1,12 +1,12 @@
-//go:build linux
-// +build linux
-
 package main
 
 import (
+	"fmt"
 	"path/filepath"
-	"sandbox/config"
-	"sandbox/utils/logger"
+	"pkg/config"
+	"pkg/models"
+	"pkg/sandbox"
+	"pkg/utils/logger"
 
 	"github.com/BurntSushi/toml"
 )
@@ -23,43 +23,19 @@ func main() {
 	}
 	logger.Info(": 程序启动")
 
-	// 	// 设置信号处理，防止孤儿进程
-	// 	signal.Ignore(syscall.SIGCHLD)
-	// 	SubmissionID := "123456"
-	// 	// ...配置解析
+	// 获取测试输入
+	input := models.GetCppTest()
 
-	// 	// 创建唯一工作目录
-	// 	workDir := filepath.Join("/tmp/sandbox", SubmissionID, strconv.FormatInt(time.Now().UnixNano(), 10))
-	// 	defer os.RemoveAll(workDir)
+	// 创建沙箱并判题
+	sb := sandbox.NewSandbox(input)
+	result, err := sb.Judge()
+	if err != nil {
+		fmt.Printf("Judge failed: %v\n", err)
+		return
+	}
 
-	// 	// ...沙箱初始化
-
-	// 	// 编译和执行分离
-	// 	result := executeInSandbox(sb, config, workDir)
-
-	// 	// 输出结果
-	// 	outputResult(result)
-	// }
-
-	// func executeInSandbox(sb *sandbox.Sandbox, config SubmissionConfig, workDir string) *Result {
-	// 	// 创建临时文件
-	// 	sourceFile := filepath.Join(workDir, "program."+getExtension(config.Language))
-	// 	if err := os.WriteFile(sourceFile, []byte(config.Code), 0600); err != nil {
-	// 		return &Result{Verdict: "System Error", Message: "无法创建源文件"}
-	// 	}
-
-	// 	// 编译代码
-	// 	executable := filepath.Join(workDir, "program")
-	// 	compileCmd := buildCompileCommand(config.Language, sourceFile, executable)
-	// 	if output, err := compileCmd.CombinedOutput(); err != nil {
-	// 		return &Result{
-	// 			Verdict: "Compilation Error",
-	// 			Message: string(output),
-	// 		}
-	// 	}
-
-	// // 运行测试用例
-	// return runTestCases(sb, config, executable)
+	// 输出结果
+	fmt.Println(result.String())
 }
 
 func loggerConfig() logger.Config {

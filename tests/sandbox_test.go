@@ -2,7 +2,7 @@ package sandbox_test
 
 import (
 	"os/exec"
-	"sandbox/sandbox/cgroups"
+	"pkg/sandbox/cgroups"
 	"strconv"
 	"testing"
 	"time"

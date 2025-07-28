@@ -15,36 +15,32 @@
 - **依赖库**：libseccomp-dev
 
 ## 快速开始
+### 准备根文件系统：
 
+```bash
+sudo mkdir -p /opt/sandbox/rootfs
+sudo cp prepare_rootfs.sh /opt/sandbox/
+cd /opt/sandbox
+sudo chmod +x prepare_rootfs.sh
+./prepare_rootfs.sh  # 使用之前提供的脚本
+```
+### 编译并运行：
+```bash
+go build -o sandbox main.go
+./sandbox
+```
 ### 本地构建与测试
 ```bash
 # 构建项目
 make build
-
-# 运行单个测试用例
-make run TEST_CASE=cpp_test.json
-
+make run
 # 运行所有测试用例
 make test
 ```
 
-### Docker容器化测试
-```bash
-# 构建Docker镜像
-make docker-build
-
-# 在容器中运行测试
-make docker-test
-
-# 清理Docker镜像
-make docker-clean
-```
-
 ## 项目结构
 - `main.go`: 沙箱主程序，包含隔离环境创建和代码执行逻辑
-- `Dockerfile`: 构建测试环境的Docker配置
 - `Makefile`: 项目构建和测试自动化脚本
-- `testcases/`: 存放JSON格式的测试用例
 - `prd.md`: 项目需求文档
 
 ## 测试用例格式
@@ -71,9 +67,6 @@ make docker-clean
 - `make run`: 运行指定测试用例（需设置TEST_CASE变量）
 - `make test`: 运行所有测试用例
 - `make clean`: 清理构建产物
-- `make docker-build`: 构建Docker测试镜像
-- `make docker-test`: 在Docker中运行测试
-- `make docker-clean`: 删除Docker镜像
 - `make help`: 显示帮助信息
 
 ## 注意事项

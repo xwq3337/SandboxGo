@@ -22,6 +22,7 @@ func NewCgroupManager(cgroupName string) *CgroupManager {
 	}
 }
 
+// Create方法创建cgroup目录
 func (cg *CgroupManager) Create() error {
 	if err := os.Mkdir(cg.cgroupPath, 0755); err != nil && !os.IsExist(err) {
 		return fmt.Errorf("failed to create cgroup directory: %w", err)
@@ -29,6 +30,17 @@ func (cg *CgroupManager) Create() error {
 	return nil
 }
 
+/*
+SetLimits方法设置cgroup的资源限制
+
+	cpuMax: 带宽限制 (Bandwidth), 限制该 cgroup 在任何 100ms (100000us) 周期内最多使用 20ms (20000us) 的 CPU 时间 (即 20% CPU 限制)(cpu.max)
+	memoryMax: # 限制该 cgroup 的内存使用量(memory.max)
+	swapMax: 限制该 cgroup 的交换空间使用量(memory.swap.max)
+	pidsMax: 限制该 cgroup 的进程数(pids.max)
+	cpuWeight:权重更高的值意味着在 CPU 竞争时获得更多份额(cpu.weight)
+	Controller: 控制组类型(cgroup.subtree_control)
+		# 启用内存和 pids 控制器供当前 cgroup 的子 cgroup 使用 (前面加 '+'号)
+*/
 func (cg *CgroupManager) SetLimits(cpuMax string, memoryMaxMB int, pidsMax int) error {
 	// 设置 CPU 限制 (格式: <max> <period>)
 	cpuMaxValue := cpuMax + " 100000"
@@ -61,7 +73,7 @@ func (cg *CgroupManager) AddProcess(pid int) error {
 		strconv.Itoa(pid))
 }
 
-// 关键修复1：改进Destroy方法确保可靠清理
+// Destroy方法确保可靠清理
 func (cg *CgroupManager) Destroy() error {
 	procsFile := filepath.Join(cg.cgroupPath, "cgroup.procs")
 	rootProcsFile := filepath.Join(cgroupRoot, "cgroup.procs")
@@ -91,7 +103,13 @@ func (cg *CgroupManager) Destroy() error {
 	return os.RemoveAll(cg.cgroupPath)
 }
 
-// 关键修复2：正确获取CPU使用时间（微秒→纳秒转换）
+/*cgroups目录结构下统计文件
+* memory.current: 当前内存使用量。
+* memory.stat: 详细内存统计（缓存、RSS 等）。
+* cpu.stat: CPU 使用统计（用户态、内核态时间，周期数等）。
+* pids.current: 当前进程数。
+ */
+// 获取CPU使用时间（纳秒）
 func (cg *CgroupManager) GetCPUUsage() (uint64, error) {
 	data, err := os.ReadFile(filepath.Join(cg.cgroupPath, "cpu.stat"))
 	if err != nil {
@@ -115,6 +133,7 @@ func (cg *CgroupManager) GetCPUUsage() (uint64, error) {
 	return 0, fmt.Errorf("usage_usec not found in cpu.stat")
 }
 
+// 获取内存使用量（字节）
 func (cg *CgroupManager) GetMemoryUsage() (uint64, error) {
 	data, err := os.ReadFile(filepath.Join(cg.cgroupPath, "memory.current"))
 	if err != nil {

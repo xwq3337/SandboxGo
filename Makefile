@@ -1,12 +1,13 @@
 all:run
+GO = /usr/local/go/bin/go
 run:
-	@go run main.go
+	@sudo $(GO) run main.go
 
 build:
-	@go build main.go
+	@sudo $(GO) build main.go
 
 clean:
 	rm -f ./dist
 	
 test:
-	@go test -count=1 ./tests -v -cover -parallel 4 
+	@sudo $(GO) test -count=1 ./tests -v -cover -parallel 4 
