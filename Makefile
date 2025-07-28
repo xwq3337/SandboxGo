@@ -1,22 +1,12 @@
-# 构建开发环境镜像
-build-dev:
-	@docker build -t sandbox-dev .
-
-# 运行开发环境（自动编译并运行）
+all:run
 run:
-	@docker run -it --rm \
-		-v $(PWD):/app \
-		-w /app \
-		sandbox-dev
+	@go run main.go
 
-# 仅编译不运行
 build:
-	@docker run -it --rm \
-		-v $(PWD):/app \
-		-w /app \
-		sandbox-dev \
-		go build -o sandbox-bin
+	@go build main.go
 
-# 清理编译结果
 clean:
-	rm -f sandbox-bin
+	rm -f ./dist
+	
+test:
+	@go test -count=1 ./tests -v -cover -parallel 4 

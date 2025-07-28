@@ -6,7 +6,7 @@ package main
 import (
 	"path/filepath"
 	"sandbox/config"
-	"sandbox/utils/log"
+	"sandbox/utils/logger"
 
 	"github.com/BurntSushi/toml"
 )
@@ -14,14 +14,15 @@ import (
 var Config config.TomlConfig
 
 func main() {
-	if err := log.InitGlobalLogger(loggerConfig()); err != nil {
+	if err := logger.InitGlobalLogger(loggerConfig()); err != nil {
 		panic(err)
 	}
-	defer log.Sync()
+	defer logger.Sync()
 	if _, err := toml.DecodeFile("config.toml", &Config); err != nil {
-		log.Debug("解析配置文件失败: ", err)
+		logger.Debug("解析配置文件失败: ", err)
 	}
-	log.Info(": 程序启动")
+	logger.Info(": 程序启动")
+
 	// 	// 设置信号处理，防止孤儿进程
 	// 	signal.Ignore(syscall.SIGCHLD)
 	// 	SubmissionID := "123456"
@@ -61,9 +62,9 @@ func main() {
 	// return runTestCases(sb, config, executable)
 }
 
-func loggerConfig() log.Config {
-	cfg := log.Config{
-		Level:      log.DebugLevel,
+func loggerConfig() logger.Config {
+	cfg := logger.Config{
+		Level:      logger.DebugLevel,
 		Filename:   filepath.Join("./logs", "app.log"),
 		MaxSize:    100, // MB
 		MaxBackups: 7,   // 保留7天

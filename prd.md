@@ -10,7 +10,7 @@
 ## 推荐使用的库：
 github.com/containerd/containerd
 github.com/containerd/cgroups
-github.com/seccomp/libseccomp-golang
+golang.org/x/sys/unix
 
 ## 编译和构建：
 - 使用golang构建系统
@@ -20,6 +20,9 @@ github.com/seccomp/libseccomp-golang
 .
 ├── config
 │   └── config.go
+|---models // input and output struct
+|---|---input.go
+|---|---output.go
 ├── sandbox
 |   |── sandbox.go
 │   ├── cgroups
@@ -39,8 +42,10 @@ github.com/seccomp/libseccomp-golang
 ├── main.go
 ├── Makefile
 ├── README.md
+```
 
 ## 输入格式（判题系统接收的配置）
+
 ```json
 {
   "submission_id": "20250709-001",   // 提交唯一标识
@@ -64,6 +69,7 @@ github.com/seccomp/libseccomp-golang
   "seccomp_profile": "cpp"           // 可选: seccomp 规则模板 (cpp/java/general)
 }
 ```
+
 ### 关键字段说明
 1. language 支持语言标识：
    - cpp/java/python3/c/golang 等，决定编译/执行命令。
