@@ -15,6 +15,7 @@ import (
 	"pkg/sandbox/cgroups"
 	"pkg/sandbox/namespaces"
 	"pkg/sandbox/seccomp"
+	"pkg/utils/logger"
 )
 
 // Sandbox 封装沙箱功能
@@ -88,7 +89,8 @@ func (s *Sandbox) Initialize() error {
 	); err != nil {
 		return fmt.Errorf("failed to set cgroup limits: %w", err)
 	}
-
+	logger.Debug("Created work directory:", s.workDir)
+	logger.Debug("RootFS:", s.getRootFS())
 	return nil
 }
 
@@ -136,7 +138,10 @@ func (s *Sandbox) getLanguageConfig() (*models.LanguageConfig, error) {
 	}
 }
 
-// Compile 编译代码
+/*
+*
+Compile 编译代码
+*/
 func (s *Sandbox) Compile() error {
 	if s.languageCfg.CompileCmd == "" {
 		return nil // 无需编译
@@ -185,7 +190,10 @@ func (s *Sandbox) Compile() error {
 	return nil
 }
 
-// RunTestCase 执行单个测试用例
+/*
+*
+RunTestCase 执行单个测试用例
+*/
 func (s *Sandbox) RunTestCase(testCase models.TestCase) (*models.TestCaseResult, error) {
 	result := &models.TestCaseResult{
 		CaseID: strconv.Itoa(testCase.CaseID),
@@ -219,10 +227,20 @@ func (s *Sandbox) RunTestCase(testCase models.TestCase) (*models.TestCaseResult,
 		return result, nil
 	}
 	defer stderrFile.Close()
-
 	// 构建执行命令
 	cmdParts := strings.Split(s.languageCfg.RunCmd, " ")
-
+	// begin: ================================================
+	// FIXME: 删除
+	logger.Debug("Work directory contents:")
+	if files, err := os.ReadDir(s.workDir); err == nil {
+		for _, f := range files {
+			logger.Debug("- ", f.Name())
+		}
+	}
+	logger.Debug("workDir: ", s.workDir)
+	logger.Debug("outputFile: ", outputPath)
+	logger.Debug("errorFile: ", stderrPath)
+	// :end ===================================================
 	// 使用命名空间管理器启动进程
 	if err := s.namespaceMgr.CreateChildProcess(cmdParts[0], cmdParts[1:]); err != nil {
 		result.Status = models.SystemError
@@ -352,7 +370,10 @@ func (s *Sandbox) RunTestCase(testCase models.TestCase) (*models.TestCaseResult,
 	}
 }
 
-// Judge 执行判题流程
+/**
+Judge 执行判题流程
+*/
+
 func (s *Sandbox) Judge() (*models.OutputResult, error) {
 	// 初始化沙箱
 	if err := s.Initialize(); err != nil {
@@ -423,7 +444,10 @@ func (s *Sandbox) Judge() (*models.OutputResult, error) {
 	}, nil
 }
 
-// Cleanup 清理沙箱资源
+/*
+*
+Cleanup 清理沙箱资源
+*/
 func (s *Sandbox) Cleanup() {
 	// 清理cgroup
 	if s.cgroupMgr != nil {

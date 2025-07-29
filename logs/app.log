@@ -34,3 +34,325 @@
 {"level":"INFO","ts":"2025-07-28T16:00:18.838Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
 {"level":"INFO","ts":"2025-07-28T16:05:58.360Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
 {"level":"INFO","ts":"2025-07-28T16:46:38.670Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"INFO","ts":"2025-07-28T17:33:31.105Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"INFO","ts":"2025-07-29T05:51:57.741Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:51:57.991Z","caller":"sandbox/sandbox.go:226","msg":"cmdParts: %v[./main]"}
+{"level":"INFO","ts":"2025-07-29T05:52:08.190Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:52:08.358Z","caller":"sandbox/sandbox.go:226","msg":"cmdParts: [./main]"}
+{"level":"INFO","ts":"2025-07-29T05:52:27.646Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:52:27.811Z","caller":"sandbox/sandbox.go:226","msg":"cmdParts: [./main]"}
+{"level":"INFO","ts":"2025-07-29T05:53:10.475Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"INFO","ts":"2025-07-29T05:53:22.791Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:53:22.984Z","caller":"sandbox/sandbox.go:226","msg":"cmdParts: [./main]"}
+{"level":"DEBUG","ts":"2025-07-29T05:53:22.984Z","caller":"sandbox/sandbox.go:226","msg":"cmdParts: [./main]"}
+{"level":"INFO","ts":"2025-07-29T05:56:49.693Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:56:49.872Z","caller":"sandbox/sandbox.go:229","msg":"cmdParts: %v"}
+{"level":"DEBUG","ts":"2025-07-29T05:56:49.872Z","caller":"sandbox/sandbox.go:230","msg":"workDir: /tmp/sandbox-1234567890479438956"}
+{"level":"DEBUG","ts":"2025-07-29T05:56:49.872Z","caller":"sandbox/sandbox.go:229","msg":"cmdParts: %v"}
+{"level":"DEBUG","ts":"2025-07-29T05:56:49.872Z","caller":"sandbox/sandbox.go:230","msg":"workDir: /tmp/sandbox-1234567890479438956"}
+{"level":"INFO","ts":"2025-07-29T05:57:28.517Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:57:28.682Z","caller":"sandbox/sandbox.go:229","msg":"cmdParts: %v"}
+{"level":"DEBUG","ts":"2025-07-29T05:57:28.682Z","caller":"sandbox/sandbox.go:230","msg":"workDir: /tmp/sandbox-12345678901037555838"}
+{"level":"DEBUG","ts":"2025-07-29T05:57:28.683Z","caller":"sandbox/sandbox.go:229","msg":"cmdParts: %v"}
+{"level":"DEBUG","ts":"2025-07-29T05:57:28.683Z","caller":"sandbox/sandbox.go:230","msg":"workDir: /tmp/sandbox-12345678901037555838"}
+{"level":"INFO","ts":"2025-07-29T05:58:07.057Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:58:07.222Z","caller":"sandbox/sandbox.go:229","msg":"cmdParts: %v"}
+{"level":"DEBUG","ts":"2025-07-29T05:58:07.222Z","caller":"sandbox/sandbox.go:230","msg":"workDir: /tmp/sandbox-12345678903563433896"}
+{"level":"DEBUG","ts":"2025-07-29T05:58:07.222Z","caller":"sandbox/sandbox.go:229","msg":"cmdParts: %v"}
+{"level":"DEBUG","ts":"2025-07-29T05:58:07.222Z","caller":"sandbox/sandbox.go:230","msg":"workDir: /tmp/sandbox-12345678903563433896"}
+{"level":"INFO","ts":"2025-07-29T05:59:18.598Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:18.763Z","caller":"sandbox/sandbox.go:229","msg":"workDir: /tmp/sandbox-12345678903998117509"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:18.763Z","caller":"sandbox/sandbox.go:230","msg":"outputFile: /tmp/sandbox-12345678903998117509/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:18.763Z","caller":"sandbox/sandbox.go:231","msg":"errorFile: /tmp/sandbox-12345678903998117509/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:18.763Z","caller":"sandbox/sandbox.go:229","msg":"workDir: /tmp/sandbox-12345678903998117509"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:18.763Z","caller":"sandbox/sandbox.go:230","msg":"outputFile: /tmp/sandbox-12345678903998117509/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:18.763Z","caller":"sandbox/sandbox.go:231","msg":"errorFile: /tmp/sandbox-12345678903998117509/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T05:59:53.474Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:53.635Z","caller":"sandbox/sandbox.go:229","msg":"workDir: /tmp/sandbox-12345678901561380329"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:53.635Z","caller":"sandbox/sandbox.go:230","msg":"outputFile: /tmp/sandbox-12345678901561380329/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:53.635Z","caller":"sandbox/sandbox.go:231","msg":"errorFile: /tmp/sandbox-12345678901561380329/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:53.636Z","caller":"sandbox/sandbox.go:229","msg":"workDir: /tmp/sandbox-12345678901561380329"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:53.636Z","caller":"sandbox/sandbox.go:230","msg":"outputFile: /tmp/sandbox-12345678901561380329/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T05:59:53.636Z","caller":"sandbox/sandbox.go:231","msg":"errorFile: /tmp/sandbox-12345678901561380329/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:02:18.728Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:18.898Z","caller":"sandbox/sandbox.go:229","msg":"workDir: /tmp/sandbox-12345678901586373596"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:18.898Z","caller":"sandbox/sandbox.go:230","msg":"outputFile: /tmp/sandbox-12345678901586373596/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:18.898Z","caller":"sandbox/sandbox.go:231","msg":"errorFile: /tmp/sandbox-12345678901586373596/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:18.898Z","caller":"sandbox/sandbox.go:229","msg":"workDir: /tmp/sandbox-12345678901586373596"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:18.898Z","caller":"sandbox/sandbox.go:230","msg":"outputFile: /tmp/sandbox-12345678901586373596/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:18.898Z","caller":"sandbox/sandbox.go:231","msg":"errorFile: /tmp/sandbox-12345678901586373596/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:02:38.062Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:38.266Z","caller":"sandbox/sandbox.go:229","msg":"workDir: /tmp/sandbox-12345678903396931244"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:38.266Z","caller":"sandbox/sandbox.go:230","msg":"outputFile: /tmp/sandbox-12345678903396931244/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:38.266Z","caller":"sandbox/sandbox.go:231","msg":"errorFile: /tmp/sandbox-12345678903396931244/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:38.266Z","caller":"sandbox/sandbox.go:229","msg":"workDir: /tmp/sandbox-12345678903396931244"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:38.266Z","caller":"sandbox/sandbox.go:230","msg":"outputFile: /tmp/sandbox-12345678903396931244/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:02:38.266Z","caller":"sandbox/sandbox.go:231","msg":"errorFile: /tmp/sandbox-12345678903396931244/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:06:10.261Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.261Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-1234567890797651975"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.261Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.434Z","caller":"sandbox/sandbox.go:231","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.434Z","caller":"sandbox/sandbox.go:234","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.434Z","caller":"sandbox/sandbox.go:234","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.434Z","caller":"sandbox/sandbox.go:234","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:241","msg":"workDir: /tmp/sandbox-1234567890797651975"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:242","msg":"outputFile: /tmp/sandbox-1234567890797651975/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:243","msg":"errorFile: /tmp/sandbox-1234567890797651975/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:231","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:234","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:241","msg":"workDir: /tmp/sandbox-1234567890797651975"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:242","msg":"outputFile: /tmp/sandbox-1234567890797651975/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:06:10.435Z","caller":"sandbox/sandbox.go:243","msg":"errorFile: /tmp/sandbox-1234567890797651975/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:14:17.373Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.373Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-12345678904180217859"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.374Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678904180217859"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678904180217859/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678904180217859/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678904180217859"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678904180217859/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:14:17.536Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678904180217859/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:16:51.582Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.582Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-12345678902070478277"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.582Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.789Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.790Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.790Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.790Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.790Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.790Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.790Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678902070478277"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.790Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678902070478277/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:16:51.790Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678902070478277/error_1.txt"}
+{"level":"INFO","ts":"2025-07-29T06:17:13.876Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:13.876Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-12345678901174154311"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:13.876Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678901174154311"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678901174154311/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:14.046Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678901174154311/error_1.txt"}
+{"level":"INFO","ts":"2025-07-29T06:17:22.648Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.649Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-1234567890827353963"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.649Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-1234567890827353963"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-1234567890827353963/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-1234567890827353963/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:243","msg":"&{0x400000e258 <nil> <nil> 0x400000e240}"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-1234567890827353963"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-1234567890827353963/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-1234567890827353963/error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:22.814Z","caller":"sandbox/sandbox.go:243","msg":"&{0x400000e258 0x4000228000 0x400020c020 0x400000e240}"}
+{"level":"INFO","ts":"2025-07-29T06:17:44.000Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.000Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-12345678901034562000"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.000Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678901034562000"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678901034562000/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678901034562000/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:243","msg":"cmdParts: [./main]"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678901034562000"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678901034562000/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678901034562000/error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:17:44.160Z","caller":"sandbox/sandbox.go:243","msg":"cmdParts: [./main]"}
+{"level":"INFO","ts":"2025-07-29T06:29:22.809Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.809Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-12345678901161437694"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.810Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678901161437694"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678901161437694/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.993Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678901161437694/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678901161437694"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678901161437694/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:22.994Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678901161437694/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:29:57.341Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.342Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-1234567890664063652"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.342Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-1234567890664063652"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-1234567890664063652/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-1234567890664063652/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-1234567890664063652"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-1234567890664063652/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:57.515Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-1234567890664063652/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:29:59.764Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.764Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-12345678901879805701"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.764Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678901879805701"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678901879805701/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.930Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678901879805701/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-12345678901879805701"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-12345678901879805701/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:29:59.931Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-12345678901879805701/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:30:00.612Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.612Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-123456789058053615"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.612Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-123456789058053615"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-123456789058053615/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.775Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-123456789058053615/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-123456789058053615"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-123456789058053615/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:00.776Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-123456789058053615/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:30:20.772Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.772Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-1234567890540578433"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.772Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-1234567890540578433"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-1234567890540578433/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.933Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-1234567890540578433/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-1234567890540578433"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-1234567890540578433/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:20.934Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-1234567890540578433/error_2.txt"}
+{"level":"INFO","ts":"2025-07-29T06:30:21.725Z","caller":"go-sandbox/main.go:24","msg":": 程序启动"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.725Z","caller":"sandbox/sandbox.go:92","msg":"Created work directory:/tmp/sandbox-1234567890754512276"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.725Z","caller":"sandbox/sandbox.go:93","msg":"RootFS:/opt/sandbox/rootfs/cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-1234567890754512276"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-1234567890754512276/output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.887Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-1234567890754512276/error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:234","msg":"Work directory contents:"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:237","msg":"- error_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:237","msg":"- error_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:237","msg":"- input_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:237","msg":"- input_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:237","msg":"- main"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:237","msg":"- main.cpp"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:237","msg":"- output_1.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:237","msg":"- output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:240","msg":"workDir: /tmp/sandbox-1234567890754512276"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:241","msg":"outputFile: /tmp/sandbox-1234567890754512276/output_2.txt"}
+{"level":"DEBUG","ts":"2025-07-29T06:30:21.888Z","caller":"sandbox/sandbox.go:242","msg":"errorFile: /tmp/sandbox-1234567890754512276/error_2.txt"}
