@@ -6,6 +6,7 @@ import (
 	"os/exec"
 	"path/filepath"
 	"pkg/sandbox/seccomp"
+	"strings"
 	"syscall"
 )
 
@@ -45,19 +46,21 @@ func (m *NamespaceManager) CreateChildProcess(command string, args []string) err
 	}
 	defer parentPipe.Close()
 
-	// 准备命令
-	m.cmd = exec.Command(command, args...)
+	// 准备命令 - 使用一个特殊的初始化程序
+	m.cmd = exec.Command("/proc/self/exe", "--init-child")
 
 	// 设置命名空间标志
 	cloneFlags := m.cloneFlags()
 	m.cmd.SysProcAttr = &syscall.SysProcAttr{
 		Cloneflags: cloneFlags,
+		// 暂时不使用chroot，因为需要root权限
 	}
 
-	// 设置标准IO
-	m.cmd.Stdin = os.Stdin
-	m.cmd.Stdout = os.Stdout
-	m.cmd.Stderr = os.Stderr
+	// 设置环境变量传递参数
+	m.cmd.Env = append(os.Environ(),
+		fmt.Sprintf("SANDBOX_COMMAND=%s", command),
+		fmt.Sprintf("SANDBOX_ARGS=%s", strings.Join(args, " ")),
+	)
 
 	// 传递同步管道到子进程
 	m.cmd.ExtraFiles = []*os.File{childPipe}
@@ -124,12 +127,7 @@ func (m *NamespaceManager) InitChildProcess() error {
 		}
 	}
 
-	// 设置新的根文件系统（Mount命名空间）
-	if m.config.RootFS != "" {
-		if err := m.setupRootFS(); err != nil {
-			return notifyParent(pipe, err)
-		}
-	}
+	// 根文件系统已经在父进程中通过chroot设置
 
 	// 挂载proc文件系统（PID命名空间）
 	if m.config.PID {

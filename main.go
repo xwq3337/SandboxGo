@@ -25,7 +25,7 @@ func main() {
 
 	// 获取测试输入
 	input := models.GetCppTest()
-
+	// input := models.GetPythonTest()
 	// 创建沙箱并判题
 	sb := sandbox.NewSandbox(input)
 	result, err := sb.Judge()

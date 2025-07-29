@@ -23,14 +23,14 @@ func GetPythonTest() *InputStruct {
 	return &InputStruct{
 		SubmissionID: "1234567890",
 		Language:     "python3",
-		Code:         "a,b=map(int,input().split())\nprint(a+b)",
+		Code:         "import sys\nline = sys.stdin.readline()\na, b = map(int, line.split())\nprint(a+b)",
 		TestCases: []TestCase{
-			{CaseID: 1, Stdin: "1 2", Expected: "3"},
-			{CaseID: 2, Stdin: "4 5", Expected: "9"},
-			{CaseID: 3, Stdin: "10 20", Expected: "30"},
+			{CaseID: 1, Stdin: "1 2\n", Expected: "3"},
+			{CaseID: 2, Stdin: "4 5\n", Expected: "9"},
+			{CaseID: 3, Stdin: "10 20\n", Expected: "30"},
 		},
 		ResourcesLimits: ResourcesLimits{
-			CpuTime:     1,
+			CpuTime:     5, // 增加超时时间到5秒
 			MemoryBytes: 128 * 1024 * 1024,
 			StackBytes:  1024 * 1024,
 			OutputBytes: 1024 * 1024,

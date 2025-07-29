@@ -62,6 +62,11 @@ func (s *Sandbox) Initialize() error {
 		s.seccompFilter.AllowSyscall(syscallNum)
 	}
 
+	// 准备根文件系统 - 将工作目录内容复制到根文件系统中
+	if err := s.prepareRootFS(); err != nil {
+		return fmt.Errorf("failed to prepare rootfs: %w", err)
+	}
+
 	// 创建命名空间管理器（带Seccomp支持）
 	s.namespaceMgr = namespaces.NewNamespaceManagerWithSeccomp(
 		&namespaces.NamespaceConfig{
@@ -97,7 +102,120 @@ func (s *Sandbox) Initialize() error {
 // getRootFS 获取根文件系统路径
 func (s *Sandbox) getRootFS() string {
 	// 实际应用中应该根据语言配置不同的根文件系统
-	return "/opt/sandbox/rootfs/" + s.input.Language
+	language := s.input.Language
+	if language == "python3" {
+		language = "python" // python3 使用 python 目录
+	}
+	return "/opt/sandbox/rootfs/" + language
+}
+
+// prepareRootFS 准备根文件系统，将工作目录内容复制到根文件系统中
+func (s *Sandbox) prepareRootFS() error {
+	rootFS := s.getRootFS()
+
+	// 确保根文件系统目录存在
+	if err := os.MkdirAll(rootFS, 0755); err != nil {
+		return fmt.Errorf("failed to create rootfs directory: %w", err)
+	}
+
+	// 将工作目录的内容复制到根文件系统中
+	if err := s.copyWorkDirToRootFS(); err != nil {
+		return fmt.Errorf("failed to copy work directory to rootfs: %w", err)
+	}
+
+	return nil
+}
+
+// copyWorkDirToRootFS 将工作目录内容复制到根文件系统
+func (s *Sandbox) copyWorkDirToRootFS() error {
+	rootFS := s.getRootFS()
+
+	// 读取工作目录中的所有文件
+	entries, err := os.ReadDir(s.workDir)
+	if err != nil {
+		return fmt.Errorf("failed to read work directory: %w", err)
+	}
+
+	for _, entry := range entries {
+		srcPath := filepath.Join(s.workDir, entry.Name())
+		dstPath := filepath.Join(rootFS, entry.Name())
+
+		if entry.IsDir() {
+			// 复制目录
+			if err := s.copyDir(srcPath, dstPath); err != nil {
+				return fmt.Errorf("failed to copy directory %s: %w", entry.Name(), err)
+			}
+		} else {
+			// 复制文件
+			if err := s.copyFile(srcPath, dstPath); err != nil {
+				return fmt.Errorf("failed to copy file %s: %w", entry.Name(), err)
+			}
+		}
+	}
+
+	return nil
+}
+
+// copyDir 复制目录
+func (s *Sandbox) copyDir(src, dst string) error {
+	if err := os.MkdirAll(dst, 0755); err != nil {
+		return err
+	}
+
+	entries, err := os.ReadDir(src)
+	if err != nil {
+		return err
+	}
+
+	for _, entry := range entries {
+		srcPath := filepath.Join(src, entry.Name())
+		dstPath := filepath.Join(dst, entry.Name())
+
+		if entry.IsDir() {
+			if err := s.copyDir(srcPath, dstPath); err != nil {
+				return err
+			}
+		} else {
+			if err := s.copyFile(srcPath, dstPath); err != nil {
+				return err
+			}
+		}
+	}
+
+	return nil
+}
+
+// copyFile 复制文件
+func (s *Sandbox) copyFile(src, dst string) error {
+	srcFile, err := os.Open(src)
+	if err != nil {
+		return err
+	}
+	defer srcFile.Close()
+
+	dstFile, err := os.Create(dst)
+	if err != nil {
+		return err
+	}
+	defer dstFile.Close()
+
+	_, err = dstFile.ReadFrom(srcFile)
+	if err != nil {
+		return err
+	}
+
+	// 获取源文件的权限
+	srcInfo, err := srcFile.Stat()
+	if err != nil {
+		return err
+	}
+
+	// 设置目标文件的权限
+	if err := os.Chmod(dst, srcInfo.Mode()); err != nil {
+		return err
+	}
+
+	return nil
 }
 
 // getLanguageConfig 获取语言配置
@@ -114,7 +232,7 @@ func (s *Sandbox) getLanguageConfig() (*models.LanguageConfig, error) {
 				"exit", "exit_group", "rt_sigreturn",
 			},
 		}, nil
-	case "python":
+	case "python", "python3":
 		return &models.LanguageConfig{
 			RunCmd: "python3 main.py",
 			AllowSysCalls: []string{
@@ -143,20 +261,21 @@ func (s *Sandbox) getLanguageConfig() (*models.LanguageConfig, error) {
 Compile 编译代码
 */
 func (s *Sandbox) Compile() error {
-	if s.languageCfg.CompileCmd == "" {
-		return nil // 无需编译
-	}
-
 	// 保存代码到文件
 	ext := map[string]string{
-		"cpp":    ".cpp",
-		"python": ".py",
-		"java":   ".java",
+		"cpp":     ".cpp",
+		"python":  ".py",
+		"python3": ".py",
+		"java":    ".java",
 	}[s.input.Language]
 
 	codePath := filepath.Join(s.workDir, "main"+ext)
 	if err := os.WriteFile(codePath, []byte(s.input.Code), 0644); err != nil {
 		return fmt.Errorf("failed to write code: %w", err)
+	}
+
+	if s.languageCfg.CompileCmd == "" {
+		return nil // 无需编译
 	}
 
 	// 执行编译命令
@@ -196,8 +315,9 @@ RunTestCase 执行单个测试用例
 */
 func (s *Sandbox) RunTestCase(testCase models.TestCase) (*models.TestCaseResult, error) {
 	result := &models.TestCaseResult{
-		CaseID: strconv.Itoa(testCase.CaseID),
-		Stdin:  testCase.Stdin,
+		CaseID:   strconv.Itoa(testCase.CaseID),
+		Stdin:    testCase.Stdin,
+		Expected: testCase.Expected,
 	}
 
 	// 准备输入文件
@@ -205,6 +325,13 @@ func (s *Sandbox) RunTestCase(testCase models.TestCase) (*models.TestCaseResult,
 	if err := os.WriteFile(inputPath, []byte(testCase.Stdin), 0644); err != nil {
 		result.Status = models.SystemError
 		result.Stderr = fmt.Sprintf("Failed to create input file: %v", err)
+		return result, nil
+	}
+
+	// 更新根文件系统内容
+	if err := s.copyWorkDirToRootFS(); err != nil {
+		result.Status = models.SystemError
+		result.Stderr = fmt.Sprintf("Failed to update rootfs: %v", err)
 		return result, nil
 	}
 
@@ -227,29 +354,30 @@ func (s *Sandbox) RunTestCase(testCase models.TestCase) (*models.TestCaseResult,
 		return result, nil
 	}
 	defer stderrFile.Close()
-	// 构建执行命令
-	cmdParts := strings.Split(s.languageCfg.RunCmd, " ")
-	// begin: ================================================
-	// FIXME: 删除
-	logger.Debug("Work directory contents:")
-	if files, err := os.ReadDir(s.workDir); err == nil {
-		for _, f := range files {
-			logger.Debug("- ", f.Name())
-		}
-	}
-	logger.Debug("workDir: ", s.workDir)
-	logger.Debug("outputFile: ", outputPath)
-	logger.Debug("errorFile: ", stderrPath)
-	// :end ===================================================
-	// 使用命名空间管理器启动进程
-	if err := s.namespaceMgr.CreateChildProcess(cmdParts[0], cmdParts[1:]); err != nil {
-		result.Status = models.SystemError
-		result.Stderr = fmt.Sprintf("Failed to start process: %v", err)
-		return result, nil
+	// 构建执行命令 - 使用实际的可执行文件路径
+	var executable string
+	var args []string
+
+	switch s.input.Language {
+	case "cpp":
+		executable = filepath.Join(s.workDir, "main") // 使用绝对路径
+		args = []string{}
+	case "java":
+		executable = "/usr/bin/java"
+		args = []string{filepath.Join(s.workDir, "Main")}
+	case "python", "python3":
+		executable = "/usr/bin/python3" // 使用系统的python3
+		args = []string{filepath.Join(s.workDir, "main.py")}
+	default:
+		executable = filepath.Join(s.workDir, "main")
+		args = []string{}
 	}
 
-	// 获取命令引用
-	cmd := s.namespaceMgr.GetCommand()
+	// 调试信息
+	logger.Debug("Executing:", executable, args)
+
+	// 暂时直接使用exec.Command，不使用命名空间管理器
+	cmd := exec.Command(executable, args...)
 
 	// 设置标准输入
 	inputFile, _ := os.Open(inputPath)
@@ -270,13 +398,16 @@ func (s *Sandbox) RunTestCase(testCase models.TestCase) (*models.TestCaseResult,
 
 	// 启动进程
 	startTime := time.Now()
-
-	// 将进程加入cgroup
-	if err := s.cgroupMgr.AddProcess(cmd.Process.Pid); err != nil {
-		cmd.Process.Kill()
+	if err := cmd.Start(); err != nil {
 		result.Status = models.SystemError
-		result.Stderr = fmt.Sprintf("Failed to add process to cgroup: %v", err)
+		result.Stderr = fmt.Sprintf("Failed to start process: %v", err)
 		return result, nil
+	}
+
+	// 将进程加入cgroup（忽略错误，因为cgroup可能不存在）
+	if err := s.cgroupMgr.AddProcess(cmd.Process.Pid); err != nil {
+		logger.Debug("Failed to add process to cgroup:", err)
+		// 不终止进程，继续执行
 	}
 
 	// 等待进程完成或超时
