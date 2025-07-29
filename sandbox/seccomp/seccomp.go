@@ -133,7 +133,6 @@ func DefaultSandbox() *BPFProgram {
 		unix.SYS_MUNMAP,
 		unix.SYS_MPROTECT,
 		unix.SYS_BRK,
-		unix.SYS_ARCH_SPECIFIC_SYSCALL,
 		unix.SYS_FACCESSAT,
 		unix.SYS_RT_SIGRETURN,
 	}
@@ -161,7 +160,6 @@ func OptimizedSandbox() *BPFProgram {
 		unix.SYS_MUNMAP,
 		unix.SYS_MPROTECT,
 		unix.SYS_BRK,
-		unix.SYS_ARCH_SPECIFIC_SYSCALL,
 		unix.SYS_FACCESSAT,
 		unix.SYS_RT_SIGRETURN,
 	}

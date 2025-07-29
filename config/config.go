@@ -14,4 +14,5 @@ type DefaultConfig struct {
 type AppConfig struct {
 	AppName string `toml:"app_name"`
 	Version string `toml:"version"`
+	Port    string `toml:"port"`
 }

@@ -61,7 +61,7 @@ type InputStruct struct {
 	SubmissionID    string          `json:"submission_id"`
 	Language        string          `json:"language"`
 	Code            string          `json:"code"`
-	TestCases       []TestCase      `json:"testcases"`
+	TestCases       []TestCase      `json:"test_cases"`
 	ResourcesLimits ResourcesLimits `json:"resources_limits"`
 	Message         string          `json:"message"`
 	SeccompProfile  string          `json:"seccomp_profile"`

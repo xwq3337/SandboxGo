@@ -1,7 +1,6 @@
 package main
 
 import (
-	"fmt"
 	"path/filepath"
 	"pkg/config"
 	"pkg/models"
@@ -9,11 +8,12 @@ import (
 	"pkg/utils/logger"
 
 	"github.com/BurntSushi/toml"
+	"github.com/gofiber/fiber/v2"
 )
 
 var Config config.TomlConfig
 
-func main() {
+func init() {
 	if err := logger.InitGlobalLogger(loggerConfig()); err != nil {
 		panic(err)
 	}
@@ -21,21 +21,26 @@ func main() {
 	if _, err := toml.DecodeFile("config.toml", &Config); err != nil {
 		logger.Debug("解析配置文件失败: ", err)
 	}
-	logger.Info(": 程序启动")
+}
+func main() {
+	app := fiber.New()
+	app.Get("/", func(c *fiber.Ctx) error {
+		return c.SendString("Hello, World!")
+	})
+	app.Get("/judge", func(c *fiber.Ctx) error {
+		inputStruct := new(models.InputStruct)
+		if err := c.BodyParser(inputStruct); err != nil {
+			return c.Status(fiber.StatusBadRequest).SendString("Bad Request")
+		}
+		sb := sandbox.NewSandbox(inputStruct)
+		result, err := sb.Judge()
+		if err != nil {
+			return c.Status(fiber.StatusInternalServerError).SendString("Internal Server Error")
+		}
+		return c.JSON(result)
+	})
+	app.Listen(":" + Config.App.Port)
 
-	// 获取测试输入
-	input := models.GetCppTest()
-	// input := models.GetPythonTest()
-	// 创建沙箱并判题
-	sb := sandbox.NewSandbox(input)
-	result, err := sb.Judge()
-	if err != nil {
-		fmt.Printf("Judge failed: %v\n", err)
-		return
-	}
-
-	// 输出结果
-	fmt.Println(result.String())
 }
 
 func loggerConfig() logger.Config {

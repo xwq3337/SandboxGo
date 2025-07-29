@@ -13,7 +13,6 @@ var SyscallMap = map[string]uint32{
 	"munmap":       unix.SYS_MUNMAP,
 	"mprotect":     unix.SYS_MPROTECT,
 	"brk":          unix.SYS_BRK,
-	"arch_prctl":   unix.SYS_ARCH_SPECIFIC_SYSCALL,
 	"exit":         unix.SYS_EXIT,
 	"exit_group":   unix.SYS_EXIT_GROUP,
 	"rt_sigreturn": unix.SYS_RT_SIGRETURN,

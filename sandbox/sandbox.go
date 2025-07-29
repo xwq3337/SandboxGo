@@ -94,8 +94,7 @@ func (s *Sandbox) Initialize() error {
 	); err != nil {
 		return fmt.Errorf("failed to set cgroup limits: %w", err)
 	}
-	logger.Debug("Created work directory:", s.workDir)
-	logger.Debug("RootFS:", s.getRootFS())
+
 	return nil
 }
 
@@ -372,9 +371,6 @@ func (s *Sandbox) RunTestCase(testCase models.TestCase) (*models.TestCaseResult,
 		executable = filepath.Join(s.workDir, "main")
 		args = []string{}
 	}
-
-	// 调试信息
-	logger.Debug("Executing:", executable, args)
 
 	// 暂时直接使用exec.Command，不使用命名空间管理器
 	cmd := exec.Command(executable, args...)

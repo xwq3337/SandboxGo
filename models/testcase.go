@@ -11,9 +11,9 @@ func GetCppTest() *InputStruct {
 		},
 		ResourcesLimits: ResourcesLimits{
 			CpuTime:     1,
-			MemoryBytes: 64 * 1024 * 1024,
-			StackBytes:  1024 * 1024,
-			OutputBytes: 1024 * 1024,
+			MemoryBytes: 67108864,
+			StackBytes:  1048576,
+			OutputBytes: 1048576,
 		},
 		Message:        "",
 		SeccompProfile: "cpp",

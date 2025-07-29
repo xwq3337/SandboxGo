@@ -1,7 +1,10 @@
 package sandbox_test
 
 import (
+	"fmt"
 	"os/exec"
+	"pkg/models"
+	"pkg/sandbox"
 	"pkg/sandbox/cgroups"
 	"strconv"
 	"testing"
@@ -18,7 +21,15 @@ func TestAdd(t *testing.T) {
 	assert.Equal(t, result, 5)
 }
 func TestSandbox(t *testing.T) {
-
+	input := models.GetCppTest()
+	// input := models.GetPythonTest()
+	sb := sandbox.NewSandbox(input)
+	result, err := sb.Judge()
+	if err != nil {
+		fmt.Printf("Judge failed: %v\n", err)
+		return
+	}
+	fmt.Println(result)
 }
 func TestCgroup(t *testing.T) {
 	cgName := "sandbox-test-" + strconv.FormatInt(time.Now().UnixNano(), 10)

@@ -11,3 +11,8 @@ clean:
 	
 test:
 	@sudo $(GO) test -count=1 ./tests -v -cover -parallel 4 
+
+
+deploy:
+	@chmod +x scripts/deploy.sh
+	@./scripts/deploy.sh

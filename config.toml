@@ -6,3 +6,4 @@ default_gpu_limit = "0" # GPU limit for all pods
 [app]
 app_name = "My Dockerized Go App"
 version = "1.0.0"
+port = "5555"
