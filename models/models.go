@@ -13,7 +13,7 @@ type ResourcesLimits struct {
 }
 
 type OutputResult struct {
-	SubmissionID string           `json:"submission_id"`
+	SubmissionID int64            `json:"submission_id"`
 	Language     string           `json:"language"`
 	Code         string           `json:"code"`
 	Verdict      Verdict          `json:"verdict"`
@@ -58,7 +58,7 @@ type LanguageConfig struct {
 }
 
 type InputStruct struct {
-	SubmissionID    string          `json:"submission_id"`
+	SubmissionID    int64           `json:"submission_id"`
 	Language        string          `json:"language"`
 	Code            string          `json:"code"`
 	TestCases       []TestCase      `json:"test_cases"`

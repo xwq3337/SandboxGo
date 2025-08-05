@@ -27,16 +27,20 @@ func main() {
 	app.Get("/", func(c *fiber.Ctx) error {
 		return c.SendString("Hello, World!")
 	})
-	app.Get("/judge", func(c *fiber.Ctx) error {
+	app.Post("/judge", func(c *fiber.Ctx) error {
 		inputStruct := new(models.InputStruct)
 		if err := c.BodyParser(inputStruct); err != nil {
 			return c.Status(fiber.StatusBadRequest).SendString("Bad Request")
 		}
+		logger.Debug("++++++++++++++++++++++++++++++++++++++++")
+		logger.Debug(inputStruct)
 		sb := sandbox.NewSandbox(inputStruct)
 		result, err := sb.Judge()
 		if err != nil {
-			return c.Status(fiber.StatusInternalServerError).SendString("Internal Server Error")
+			return c.Status(fiber.StatusInternalServerError).SendString("Internal Server Error" + err.Error())
 		}
+		logger.Debug(result)
+		logger.Debug("++++++++++++++++++++++++++++++++++++++++")
 		return c.JSON(result)
 	})
 	app.Listen(":" + Config.App.Port)

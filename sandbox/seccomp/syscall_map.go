@@ -24,6 +24,7 @@ var SyscallMap = map[string]uint32{
 	"stat":         unix.SYS_FSTAT,
 	"lseek":        unix.SYS_LSEEK,
 	"getpid":       unix.SYS_GETPID,
+	"arch_prctl":   unix.SYS_ARCH_PRCTL, // accepted
 	"getcwd":       unix.SYS_GETCWD,
 	"chdir":        unix.SYS_CHDIR,
 	"readlink":     unix.SYS_READLINKAT,

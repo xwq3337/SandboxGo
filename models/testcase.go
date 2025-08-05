@@ -2,7 +2,7 @@ package models
 
 func GetCppTest() *InputStruct {
 	return &InputStruct{
-		SubmissionID: "1234567890",
+		SubmissionID: 1234567890,
 		Language:     "cpp",
 		Code:         "#include <iostream>\nint main(){int a,b,c;std::cin>>a>>b>>c;std::cout<<a+b+c<<std::endl;return 0;}",
 		TestCases: []TestCase{
@@ -21,7 +21,7 @@ func GetCppTest() *InputStruct {
 }
 func GetPythonTest() *InputStruct {
 	return &InputStruct{
-		SubmissionID: "1234567890",
+		SubmissionID: 1234567890,
 		Language:     "python3",
 		Code:         "import sys\nline = sys.stdin.readline()\na, b = map(int, line.split())\nprint(a+b)",
 		TestCases: []TestCase{
@@ -42,7 +42,7 @@ func GetPythonTest() *InputStruct {
 
 func GetGoTest() *InputStruct {
 	return &InputStruct{
-		SubmissionID: "1234567890",
+		SubmissionID: 1234567890,
 		Language:     "go",
 		Code:         "package main; func main() { println(1+2+3) }",
 		TestCases: []TestCase{
@@ -60,7 +60,7 @@ func GetGoTest() *InputStruct {
 }
 func GetJavaTest() *InputStruct {
 	return &InputStruct{
-		SubmissionID: "1234567890",
+		SubmissionID: 1234567890,
 		Language:     "java",
 		Code:         "public class Main { public static void main(String[] args) { System.out.println(1+2+3); } }",
 		TestCases: []TestCase{
@@ -78,7 +78,7 @@ func GetJavaTest() *InputStruct {
 }
 func GetRustTest() *InputStruct {
 	return &InputStruct{
-		SubmissionID: "1234567890",
+		SubmissionID: 1234567890,
 		Language:     "rust",
 		Code:         "fn main() { println!(\"1+2+3\"); }",
 		TestCases: []TestCase{

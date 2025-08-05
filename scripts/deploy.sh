@@ -37,7 +37,7 @@ rm -rf ${BUILD_DIR} && mkdir -p ${BUILD_DIR} || {
 }
 echo -e "${COLOR_GREEN}√ 构建目录准备完成${COLOR_RESET}"
 
-# 步骤1：构建Go二进制文件
+# 步骤1：构建Go二进制文件(GOARCH=amd64)
 echo -e "${COLOR_BLUE}[步骤1/6] 正在构建Go二进制文件...${COLOR_RESET}"
 GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -o ${BUILD_DIR}/go-sandbox || {
     echo -e "${COLOR_RED}[错误] Go二进制文件构建失败!${COLOR_RESET}"
@@ -55,9 +55,18 @@ echo -e "${COLOR_GREEN}√ 配置文件复制完成${COLOR_RESET}"
 
 # 步骤3：上传文件到服务器
 echo -e "${COLOR_BLUE}[步骤3/6] 上传文件到服务器...${COLOR_RESET}"
-echo -e "${COLOR_BLUE}[准备] 检查并创建远程目录...${COLOR_RESET}"
-ssh ${SERVER_USER}@${SERVER_IP} "sudo mkdir -p ${REMOTE_DIR} && sudo chown ${SERVER_USER}:${SERVER_USER} ${REMOTE_DIR}" || {
-    echo -e "${COLOR_RED}[错误] 创建远程目录失败！${COLOR_RESET}"
+echo -e "${COLOR_BLUE}[准备] 检查并清理远程文件...${COLOR_RESET}"
+
+# 新增：检查远程文件是否存在，存在则删除
+ssh ${SERVER_USER}@${SERVER_IP} "
+    if [ -f '${REMOTE_DIR}/go-sandbox' ]; then  # 检查文件是否存在[1,5](@ref)
+        sudo rm -f '${REMOTE_DIR}/go-sandbox'   # 强制删除现有文件[7,9](@ref)
+        echo '旧版本文件已删除'
+    fi
+    sudo mkdir -p '${REMOTE_DIR}'               # 确保目录存在
+    sudo chown ${SERVER_USER}:${SERVER_USER} '${REMOTE_DIR}'
+" || {
+    echo -e "${COLOR_RED}[错误] 远程清理操作失败！${COLOR_RESET}"
     exit 1
 }
 scp ${BUILD_DIR}/go-sandbox ${SERVER_USER}@${SERVER_IP}:${REMOTE_DIR}/ || {

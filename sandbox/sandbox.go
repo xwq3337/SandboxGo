@@ -38,8 +38,9 @@ func NewSandbox(input *models.InputStruct) *Sandbox {
 
 // Initialize 初始化沙箱环境
 func (s *Sandbox) Initialize() error {
+	tempDir := fmt.Sprintf("sandbox-%d", s.input.SubmissionID)
 	// 创建临时工作目录
-	dir, err := os.MkdirTemp("", "sandbox-"+s.input.SubmissionID)
+	dir, err := os.MkdirTemp("", tempDir)
 	if err != nil {
 		return fmt.Errorf("failed to create temp dir: %w", err)
 	}
@@ -79,7 +80,7 @@ func (s *Sandbox) Initialize() error {
 	)
 
 	// 创建cgroup管理器
-	cgroupName := "sandbox-" + s.input.SubmissionID
+	cgroupName := tempDir
 	s.cgroupMgr = cgroups.NewCgroupManager(cgroupName)
 	if err := s.cgroupMgr.Create(); err != nil {
 		return fmt.Errorf("failed to create cgroup: %w", err)
