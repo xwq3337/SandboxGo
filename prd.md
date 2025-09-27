@@ -20,7 +20,7 @@ golang.org/x/sys/unix
 .
 ├── config
 │   └── config.go
-|---models // input and output struct
+|---models
 |---|---input.go
 |---|---output.go
 ├── sandbox
